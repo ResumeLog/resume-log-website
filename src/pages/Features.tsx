@@ -67,6 +67,26 @@ const features: Feature[] = [
     ),
   },
   {
+    id: 'people-companies',
+    short: 'People & companies',
+    title: 'Recruiters and companies, next to your jobs',
+    plan: 'Free',
+    body: 'Save a recruiter’s profile or a company page from the same side panel. People and companies get tables of their own, so you can see who you’ve spoken to and where they work.',
+    points: [
+      'People: name, job title, company and LinkedIn profile',
+      'Companies: industry, size and location',
+      'Sort, filter and edit them like your jobs',
+    ],
+    visual: (
+      <Stage bleed className="h-full">
+        <div className="flex flex-col gap-6">
+          <ScreenshotFrame {...screens.peopleTable} />
+          <ScreenshotFrame {...screens.companiesTable} />
+        </div>
+      </Stage>
+    ),
+  },
+  {
     id: 'dashboard',
     short: 'Dashboard',
     title: 'A dashboard that shows how it’s going',
