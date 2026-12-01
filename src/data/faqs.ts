@@ -55,7 +55,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'What statuses can a job have?',
-        a: 'Bookmarked, Applied, Interviewing, Negotiating, Accepted and Closed. Your response rate and outcome funnel on the dashboard are worked out from them.',
+        a: 'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted and Rejected, and you can add your own. Your response rate and outcome funnel on the dashboard are worked out from them.',
       },
       {
         q: 'Can I save recruiters and companies too?',

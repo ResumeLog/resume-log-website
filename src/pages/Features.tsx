@@ -55,7 +55,7 @@ const features: Feature[] = [
     plan: 'Free',
     body: 'Every saved job lands in a table you can sort and customise. Give it a status, note your salary expectation, attach the CV you sent and keep the original description.',
     points: [
-      'Bookmarked, Applied, Interviewing, Negotiating, Accepted, Closed',
+      'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted, Rejected',
       'Choose which columns you see, and add your own',
       'Attach a PDF resume to each job',
       'Separate lists for people and companies',

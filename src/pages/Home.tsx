@@ -80,7 +80,7 @@ const bento: { title: string; body: string; visual: ReactNode; label?: string }[
   },
   {
     title: 'Statuses that move with you.',
-    body: 'Bookmarked to Applied to Interviewing in a click. Your response rate is worked out from them.',
+    body: 'Saved to Applied to Interviewing in a click. Your response rate is worked out from them.',
     visual: <StatusBoard className="h-[300px]" />,
   },
   {

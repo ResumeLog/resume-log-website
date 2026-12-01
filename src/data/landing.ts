@@ -44,7 +44,7 @@ export const landingPages: LandingPage[] = [
         id: 'how',
         heading: 'How do I track my job applications with ResumeLog?',
         answer:
-          'Install the Chrome extension, sign in with Google, and press Save on a job on any supported job board. The job appears in your tracker as Bookmarked. Move it to Applied, Interviewing, Negotiating, Accepted or Closed as things happen.',
+          'Install the Chrome extension, sign in with Google, and press Save on a job on any supported job board. The job appears in your tracker as Bookmarked. Move it to Applied, Interviewing, Negotiating, Accepted, Ghosted or Rejected as things happen.',
         blocks: [
           {
             type: 'ol',
