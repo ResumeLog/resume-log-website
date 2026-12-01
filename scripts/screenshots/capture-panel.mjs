@@ -75,7 +75,7 @@ pg.on('console', (m) => m.type() === 'error' && console.warn('console', m.text()
 await pg.goto(`${ORIGIN}/sidepanel.html`, { waitUntil: 'networkidle' });
 await pg.waitForTimeout(2500);
 await pg.screenshot({ path: 'shots/extension-panel.png' });
-await pg.getByRole('button', { name: 'Save', exact: true }).click();
+await pg.getByRole('button', { name: 'Save job', exact: true }).click();
 await pg.waitForTimeout(1500);
 await pg.screenshot({ path: 'shots/extension-saved.png' });
 await pg.getByText(/^History/).click();
