@@ -64,8 +64,9 @@ const steps: Step[] = [
     lead: 'Follow up before it goes cold.',
     tail: 'Applications with no reply after two weeks are listed for you, next to a funnel that shows where things usually stall.',
     visual: (
-      <Stage className="p-6 sm:p-10">
-        <ScreenshotFrame {...screens.followUpsFunnel} variant="plain" />
+      <Stage className="flex items-start justify-center gap-4 p-6 sm:gap-6 sm:p-10">
+        <ScreenshotFrame {...screens.followUps} variant="plain" className="w-1/2 max-w-[340px]" />
+        <ScreenshotFrame {...screens.recentActivity} variant="plain" className="w-1/2 max-w-[340px] translate-y-8" />
       </Stage>
     ),
   },

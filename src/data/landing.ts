@@ -165,7 +165,7 @@ export const landingPages: LandingPage[] = [
     h1: { lead: 'Track every LinkedIn job', tail: 'without copy and paste.' },
     intro:
       'ResumeLog is a LinkedIn job tracker for Chrome. It saves LinkedIn jobs, recruiters and companies in one click, and keeps the full job description, your status and the resume you sent together in your tracker.',
-    screen: 'jobDetail',
+    screen: 'peopleTable',
     sections: [
       {
         id: 'applied',

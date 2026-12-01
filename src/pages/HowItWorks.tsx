@@ -53,7 +53,7 @@ const steps: Step[] = [
     body: 'Apply wherever the job is. Then set the status to Applied and attach the PDF you sent, so the job, the description and your resume stay together.',
     visual: (
       <Stage className="flex h-full items-center justify-center p-6 sm:p-10">
-        <ScreenshotFrame {...screens.jobDetail} variant="plain" className="w-full max-w-md" />
+        <ScreenshotFrame {...screens.jobStatus} variant="plain" className="w-full max-w-lg" />
       </Stage>
     ),
   },
@@ -62,7 +62,7 @@ const steps: Step[] = [
     body: 'Open the dashboard to see what’s moved. Update statuses as replies arrive, follow up on anything that’s gone quiet (Pro), and use the funnel to see where things stall.',
     visual: (
       <Stage className="flex h-full items-center p-6 sm:p-10">
-        <ScreenshotFrame {...screens.followUpsFunnel} variant="plain" />
+        <ScreenshotFrame {...screens.pipeline} variant="plain" />
       </Stage>
     ),
   },

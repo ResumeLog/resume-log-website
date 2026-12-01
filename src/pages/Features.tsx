@@ -122,8 +122,8 @@ const features: Feature[] = [
     body: 'Jobs you applied to two or more weeks ago with no reply are listed on your dashboard, oldest first, with how long each has been waiting.',
     points: ['Nothing to set up', 'Click a job to open it and update its status'],
     visual: (
-      <Stage className="flex h-full items-center p-6 sm:p-10">
-        <ScreenshotFrame {...screens.followUpsFunnel} variant="plain" />
+      <Stage className="flex h-full items-center justify-center p-6 sm:p-10">
+        <ScreenshotFrame {...screens.followUps} variant="plain" className="w-full max-w-[380px]" />
       </Stage>
     ),
   },
