@@ -6,13 +6,16 @@ const OUT = fileURLToPath(new URL('../../src/assets/screens', import.meta.url));
 fs.mkdirSync(OUT, { recursive: true });
 const jobs = [
   ['dashboard', 'dashboard', null, 1600],
-  ['dashboard-full', 'follow-ups-funnel', [268, 636, 1160, 394], 1400],
-  ['dashboard-full', 'recent-activity', [268, 1036, 1160, 560], 1400],
+  ['pipeline', 'pipeline', null, 1400], // element shots: no crop needed
+  ['follow-ups', 'follow-ups', null, 1000],
+  ['recent-activity', 'recent-activity', null, 1000],
   ['jobs', 'jobs-table', [0, 0, 1440, 780], 1600],
-  ['job-detail', 'job-detail', [360, 95, 720, 710], 1100],
+  ['job-status', 'job-status', [330, 90, 830, 330], 1100],
+  ['companies', 'companies-table', [0, 0, 1440, 460], 1600],
+  ['people', 'people-table', [0, 0, 1440, 420], 1600],
   ['editor-ats', 'editor-ats', null, 1600],
-  ['editor-ats', 'ats-panel', [1060, 48, 380, 852], 760],
-  ['resumes', 'resume-library', [0, 0, 1060, 580], 1400],
+  ['editor-ats', 'ats-panel', [1080, 48, 360, 852], 720],
+  ['resumes', 'resume-library', [0, 0, 1160, 660], 1400],
   ['extension-panel', 'extension-detected', null, 800],
   ['extension-history', 'extension-saved', null, 800],
 ];
@@ -24,6 +27,6 @@ for (const [src, name, crop, width] of jobs) {
 }
 
 // 800px variants for srcset (phones) — wide shots only.
-for (const name of ['dashboard', 'jobs-table', 'editor-ats', 'job-detail', 'resume-library', 'follow-ups-funnel', 'recent-activity']) {
+for (const name of ['dashboard', 'pipeline', 'jobs-table', 'job-status', 'companies-table', 'people-table', 'editor-ats', 'resume-library']) {
   await sharp(`${OUT}/${name}.webp`).resize({ width: 800 }).webp({ quality: 80, effort: 6 }).toFile(`${OUT}/${name}-800.webp`);
 }

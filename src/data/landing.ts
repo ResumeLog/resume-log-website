@@ -44,15 +44,15 @@ export const landingPages: LandingPage[] = [
         id: 'how',
         heading: 'How do I track my job applications with ResumeLog?',
         answer:
-          'Install the Chrome extension, sign in with Google, and press Save on a job on any supported job board. The job appears in your tracker as Bookmarked. Move it to Applied, Interviewing, Negotiating, Accepted or Closed as things happen.',
+          'Install the Chrome extension, sign in with Google, and press Save on a job on any supported job board. The job appears in your tracker as Bookmarked. Move it to Applied, Interviewing, Negotiating, Accepted, Ghosted or Rejected as things happen.',
         blocks: [
           {
             type: 'ol',
             items: [
               'Add ResumeLog to Chrome and sign in with Google (about two minutes).',
               'Open a job on LinkedIn, Indeed, Glassdoor, Ashby or Y Combinator and press Save in the side panel.',
-              'Apply, then set the status to Applied and attach the resume you sent.',
-              'Update the status as replies arrive; the dashboard works out your response rate.',
+              'Apply, then set the status to Applied.',
+              'Update the status as replies arrive; the dashboard pipeline shows where each one stands.',
             ],
           },
         ],
@@ -61,7 +61,7 @@ export const landingPages: LandingPage[] = [
         id: 'what-is-saved',
         heading: 'What does each row keep?',
         answer:
-          'Each job keeps the title, company, location and the full job description, plus your status, salary expectation and the PDF resume you sent. You choose which columns you see and can add your own.',
+          'Each job keeps the title, company, location and the full job description, plus your status and salary expectation. You can sort and filter by any of them, and add your own statuses.',
       },
       {
         id: 'vs-spreadsheet',
@@ -75,9 +75,9 @@ export const landingPages: LandingPage[] = [
             rows: [
               ['Adding a job', 'Copy and paste by hand', 'One click on the job page'],
               ['Job description', 'Lost when the posting closes', 'Saved in full'],
-              ['Resume you sent', 'Separate folder', 'Attached to the job'],
+              ['Resume versions', 'Separate folder', 'One library, next to the editor'],
               ['Follow-ups', 'Remember yourself', 'Flagged after two weeks (Pro)'],
-              ['Response rate', 'Formulas', 'Worked out for you'],
+              ['Where applications stall', 'Formulas', 'A pipeline chart, built for you'],
             ],
           },
         ],
@@ -161,23 +161,23 @@ export const landingPages: LandingPage[] = [
     name: 'LinkedIn job tracker',
     title: 'LinkedIn Job Tracker: Save Jobs, Recruiters & Companies | ResumeLog',
     description:
-      'Track LinkedIn jobs, recruiters and companies in one click. ResumeLog keeps the full job description, your status and the resume you sent, so nothing gets lost.',
+      'Track LinkedIn jobs, recruiters and companies in one click. ResumeLog keeps the full job description and your status, so nothing gets lost.',
     h1: { lead: 'Track every LinkedIn job', tail: 'without copy and paste.' },
     intro:
-      'ResumeLog is a LinkedIn job tracker for Chrome. It saves LinkedIn jobs, recruiters and companies in one click, and keeps the full job description, your status and the resume you sent together in your tracker.',
-    screen: 'jobDetail',
+      'ResumeLog is a LinkedIn job tracker for Chrome. It saves LinkedIn jobs, recruiters and companies in one click, and keeps the full job description and your status together in your tracker.',
+    screen: 'peopleTable',
     sections: [
       {
         id: 'applied',
         heading: 'How do I keep track of jobs I applied to on LinkedIn?',
         answer:
-          'LinkedIn’s own “Applied” list doesn’t keep a copy of the job description, your notes or the resume you sent. Press Save on the job in the ResumeLog side panel, then set it to Applied and attach your resume, so it’s all there when a recruiter calls.',
+          'LinkedIn’s own “Applied” list doesn’t keep a copy of the job description or track what happened next. Press Save on the job in the ResumeLog side panel, then set it to Applied, so the description is there when a recruiter calls.',
       },
       {
         id: 'saved-jobs',
         heading: 'Why not just use LinkedIn’s saved jobs?',
         answer:
-          'LinkedIn saved jobs can’t hold a status, your notes, the resume version you sent or a salary expectation, and closed postings lose their description. ResumeLog keeps all of that in a table you can sort, filter and customise.',
+          'LinkedIn saved jobs can’t hold a status or a salary expectation, and closed postings lose their description. ResumeLog keeps all three in a table you can sort and filter.',
       },
       {
         id: 'people',
@@ -278,17 +278,17 @@ export const landingPages: LandingPage[] = [
     name: 'Resume manager',
     title: 'Resume Manager: Every Version, Every Job | ResumeLog',
     description:
-      'Keep every tailored resume in one library, edit Word resumes in the browser, publish PDFs and attach the exact version you sent to each job application.',
-    h1: { lead: 'A resume manager', tail: 'that knows which version you sent.' },
+      'Keep every tailored resume in one library, edit Word resumes in the browser, and publish tailored PDFs for each job application.',
+    h1: { lead: 'A resume manager', tail: 'with every version in one place.' },
     intro:
-      'ResumeLog is a resume manager for job seekers. Upload a Word resume, edit it in the browser with its formatting intact, publish tailored PDFs to one library, and attach the exact version you sent to each job, so “cv-final-v3.pdf” is never a mystery again.',
+      'ResumeLog is a resume manager for job seekers. Upload a Word resume, edit it in the browser with its formatting intact, and publish tailored PDFs to one library, so “cv-final-v3.pdf” is never a mystery again.',
     screen: 'resumeLibrary',
     sections: [
       {
         id: 'versions',
         heading: 'How do I manage multiple resume versions?',
         answer:
-          'Keep one base resume, then publish a tailored PDF for each kind of role or each important application. ResumeLog stores them together in a library; star the versions you use most and attach the right one to every job you track.',
+          'Keep one base resume, then publish a tailored PDF for each kind of role or each important application. ResumeLog stores them together in a library; star the versions you use most so the right one is easy to find.',
       },
       {
         id: 'editor',
@@ -324,10 +324,10 @@ export const landingPages: LandingPage[] = [
     name: 'Job search organizer',
     title: 'Job Search Organizer & Job Hunt CRM | ResumeLog',
     description:
-      'Organise your whole job search: jobs, recruiters, companies, resumes and follow-ups in one dashboard, with a response rate and outcome funnel. Free to start.',
+      'Organise your whole job search: jobs, recruiters, companies, resumes and follow-ups in one dashboard, with a pipeline of every application. Free to start.',
     h1: { lead: 'Your whole job search,', tail: 'organised in one place.' },
     intro:
-      'ResumeLog is a job search organizer: a free Chrome extension plus a dashboard that keeps your jobs, recruiters, companies and resumes together. It shows your response rate, an outcome funnel from saved to accepted, and which applications need a follow-up.',
+      'ResumeLog is a job search organizer: a free Chrome extension plus a dashboard that keeps your jobs, recruiters, companies and resumes together. It shows how many jobs you applied to and interviewed for, where each one is now, and which applications need a follow-up.',
     screen: 'dashboard',
     sections: [
       {
@@ -340,7 +340,7 @@ export const landingPages: LandingPage[] = [
             type: 'ol',
             items: [
               'Save every job you might apply to, as you find it.',
-              'Tailor and attach the resume you send to each one.',
+              'Tailor your resume for each one with the ATS check.',
               'Update statuses as replies arrive.',
               'Once a week, follow up on anything quiet for two weeks.',
             ],
@@ -357,7 +357,7 @@ export const landingPages: LandingPage[] = [
         id: 'metrics',
         heading: 'How do I know if my job search is working?',
         answer:
-          'The dashboard shows how many applications got a response by week (last 7 days, 30 days or 3 months) and a funnel from saved to accepted, so you can see whether the problem is getting replies or converting interviews.',
+          'The dashboard shows how many jobs you saved each day and a pipeline from saved to applied, interviewed and negotiated, so you can see whether the problem is getting replies or converting interviews.',
       },
     ],
     faqs: [

@@ -39,7 +39,7 @@ const steps: Step[] = [
     id: 'organise',
     name: 'Organise',
     lead: 'Every application, one table.',
-    tail: 'Status, salary expectation, the CV you sent and the original posting, all on one row you can sort and customise.',
+    tail: 'Status, salary expectation, location and the original posting, all on one row you can sort and filter.',
     visual: (
       <Stage bleed>
         <ScreenshotFrame {...screens.jobsTable} />
@@ -62,10 +62,11 @@ const steps: Step[] = [
     name: 'Follow up',
     label: 'Pro',
     lead: 'Follow up before it goes cold.',
-    tail: 'Applications with no reply after two weeks are listed for you, next to a funnel that shows where things usually stall.',
+    tail: 'Applications with no reply after two weeks are listed for you, oldest first, next to everything you’ve saved lately.',
     visual: (
-      <Stage className="p-6 sm:p-10">
-        <ScreenshotFrame {...screens.followUpsFunnel} variant="plain" />
+      <Stage className="flex items-start justify-center gap-4 p-6 sm:gap-6 sm:p-10">
+        <ScreenshotFrame {...screens.followUps} variant="plain" className="w-1/2 max-w-[340px]" />
+        <ScreenshotFrame {...screens.recentActivity} variant="plain" className="w-1/2 max-w-[340px] translate-y-8" />
       </Stage>
     ),
   },
@@ -79,7 +80,7 @@ const bento: { title: string; body: string; visual: ReactNode; label?: string }[
   },
   {
     title: 'Statuses that move with you.',
-    body: 'Bookmarked to Applied to Interviewing in a click. Your response rate is worked out from them.',
+    body: 'Saved to Applied to Interviewing in a click. Your dashboard pipeline is built from them.',
     visual: <StatusBoard className="h-[300px]" />,
   },
   {
@@ -105,14 +106,14 @@ const useCases: Record<string, string> = {
   'linkedin-job-tracker': 'Save LinkedIn jobs, recruiters and companies.',
   'ats-resume-checker': 'Score your resume against the job, in six parts.',
   'resume-manager': 'Every tailored version, and which one you sent.',
-  'job-search-organizer': 'Jobs, people and companies, with a response rate.',
+  'job-search-organizer': 'Jobs, people and companies, with a pipeline view.',
 }
 
 const extras = [
   {
     icon: FileText,
     title: 'A resume library.',
-    body: 'Every tailored version in one place. Star the ones you use most and attach the exact PDF to each job.',
+    body: 'Every tailored version in one place. Star the ones you use most so the right PDF is always at hand.',
   },
   {
     icon: Lock,

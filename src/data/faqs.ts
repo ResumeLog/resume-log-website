@@ -55,7 +55,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'What statuses can a job have?',
-        a: 'Bookmarked, Applied, Interviewing, Negotiating, Accepted and Closed. Your response rate and outcome funnel on the dashboard are worked out from them.',
+        a: 'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted and Rejected, and you can add your own. The pipeline on your dashboard is built from them.',
       },
       {
         q: 'Can I save recruiters and companies too?',
@@ -99,7 +99,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'How do I remember which resume I sent to which job?',
-        a: 'Attach the PDF you sent to the job in your tracker, and it stays with that job.',
+        a: 'Publish a tailored PDF for each application from the editor. Your resume library keeps every version with the date it was made, so you can match it to the job.',
       },
     ],
   },
@@ -125,6 +125,10 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'Can I get a refund?',
         a: 'Yes. Every payment has a 14-day money-back guarantee. You can cancel any time from your account settings or the link in your Paddle receipt, and keep access until the end of the period you paid for.',
+      },
+      {
+        q: 'How do I downgrade to Free?',
+        a: 'In the dashboard, open Settings, then Plans, and press Downgrade on the Free plan. You keep Pro until the end of the period you’ve paid for, then move to Free and aren’t charged again.',
       },
     ],
   },

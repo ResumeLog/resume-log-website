@@ -40,7 +40,7 @@ export const guides: Guide[] = [
       name: 'How to track job applications',
       steps: [
         { name: 'Capture every job when you find it', text: 'Save the job with its full description before you apply, so you have it after the posting closes.' },
-        { name: 'Use a fixed set of statuses', text: 'Bookmarked, Applied, Interviewing, Negotiating, Accepted, Closed.' },
+        { name: 'Use a fixed set of statuses', text: 'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted, Rejected.' },
         { name: 'Attach what you sent', text: 'Keep the exact resume version and any application answers with the job.' },
         { name: 'Note the people', text: 'Record the recruiter or hiring manager and the company alongside the job.' },
         { name: 'Review weekly', text: 'Update statuses and follow up on applications with no reply after about two weeks.' },
@@ -77,7 +77,7 @@ export const guides: Guide[] = [
         id: 'statuses',
         heading: 'Which statuses should you use?',
         answer:
-          'Keep it short and fixed: Bookmarked (found, not applied), Applied, Interviewing, Negotiating, Accepted and Closed. Fewer statuses mean less to maintain, and a fixed set lets you count your response rate and see where applications tend to stall.',
+          'Keep it short and fixed: Saved (found, not applied), Applied, Interviewing, Negotiating, Accepted, Ghosted (no reply) and Rejected. Fewer statuses mean less to maintain, and a fixed set lets you count your response rate and see where applications tend to stall.',
       },
       {
         id: 'spreadsheet-or-app',
@@ -235,7 +235,7 @@ export const guides: Guide[] = [
         id: 'how-many',
         heading: 'How many times should you follow up?',
         answer:
-          'Once, then once more after another week or so. If there’s still no reply, mark the application closed and put the time into new ones. A tracker that shows how long each application has waited makes this easy to keep straight.',
+          'Once, then once more after another week or so. If there’s still no reply, mark the application ghosted and put the time into new ones. A tracker that shows how long each application has waited makes this easy to keep straight.',
         blocks: [
           {
             type: 'p',

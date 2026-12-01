@@ -53,11 +53,10 @@ const features: Feature[] = [
     short: 'Job tracker',
     title: 'A job tracker that fills itself in',
     plan: 'Free',
-    body: 'Every saved job lands in a table you can sort and customise. Give it a status, note your salary expectation, attach the CV you sent and keep the original description.',
+    body: 'Every saved job lands in a table you can sort and filter. Give it a status, note your salary expectation and keep the original description.',
     points: [
-      'Bookmarked, Applied, Interviewing, Negotiating, Accepted, Closed',
-      'Choose which columns you see, and add your own',
-      'Attach a PDF resume to each job',
+      'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted, Rejected',
+      'Add your own statuses when the defaults don’t fit',
       'Separate lists for people and companies',
     ],
     visual: (
@@ -67,14 +66,34 @@ const features: Feature[] = [
     ),
   },
   {
+    id: 'people-companies',
+    short: 'People & companies',
+    title: 'Recruiters and companies, next to your jobs',
+    plan: 'Free',
+    body: 'Save a recruiter’s profile or a company page from the same side panel. People and companies get tables of their own, so you can see who you’ve spoken to and where they work.',
+    points: [
+      'People: name, job title, company and LinkedIn profile',
+      'Companies: industry, size and location',
+      'Sort, filter and edit them like your jobs',
+    ],
+    visual: (
+      <Stage bleed className="h-full">
+        <div className="flex flex-col gap-6">
+          <ScreenshotFrame {...screens.peopleTable} />
+          <ScreenshotFrame {...screens.companiesTable} />
+        </div>
+      </Stage>
+    ),
+  },
+  {
     id: 'dashboard',
     short: 'Dashboard',
     title: 'A dashboard that shows how it’s going',
     plan: 'Free · more on Pro',
-    body: 'How many jobs, people and companies you’ve saved, how many applications got a response, and where in the process things tend to stop.',
+    body: 'What you’ve saved in the last 30 days, how many of those jobs you applied to and interviewed for, and where each one is now.',
     points: [
-      'Response rate by week: last 7 days, 30 days or 3 months',
-      'An outcome funnel from saved to accepted',
+      'Jobs, people, companies and resumes saved, day by day',
+      'A pipeline from saved to applied, interviewed and negotiated',
       'A feed of everything you’ve recently saved',
     ],
     visual: (
@@ -122,8 +141,8 @@ const features: Feature[] = [
     body: 'Jobs you applied to two or more weeks ago with no reply are listed on your dashboard, oldest first, with how long each has been waiting.',
     points: ['Nothing to set up', 'Click a job to open it and update its status'],
     visual: (
-      <Stage className="flex h-full items-center p-6 sm:p-10">
-        <ScreenshotFrame {...screens.followUpsFunnel} variant="plain" />
+      <Stage className="flex h-full items-center justify-center p-6 sm:p-10">
+        <ScreenshotFrame {...screens.followUps} variant="plain" className="w-full max-w-[380px]" />
       </Stage>
     ),
   },
