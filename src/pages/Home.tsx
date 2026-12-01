@@ -39,7 +39,7 @@ const steps: Step[] = [
     id: 'organise',
     name: 'Organise',
     lead: 'Every application, one table.',
-    tail: 'Status, salary expectation, the CV you sent and the original posting, all on one row you can sort and customise.',
+    tail: 'Status, salary expectation, location and the original posting, all on one row you can sort and filter.',
     visual: (
       <Stage bleed>
         <ScreenshotFrame {...screens.jobsTable} />
@@ -113,7 +113,7 @@ const extras = [
   {
     icon: FileText,
     title: 'A resume library.',
-    body: 'Every tailored version in one place. Star the ones you use most and attach the exact PDF to each job.',
+    body: 'Every tailored version in one place. Star the ones you use most so the right PDF is always at hand.',
   },
   {
     icon: Lock,

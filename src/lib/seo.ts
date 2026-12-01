@@ -192,7 +192,7 @@ const website = {
 }
 
 export const featureList = [
-  'Job application tracker with statuses, salary expectation and attached resume',
+  'Job application tracker with statuses, custom statuses and salary expectation',
   'One-click save of jobs, companies and recruiters from LinkedIn, Indeed, Glassdoor, Ashby and Y Combinator (more job boards coming)',
   'ATS resume checker with a six-part score and missing keywords',
   'Word (.docx) resume editor with PDF publishing and a resume library',

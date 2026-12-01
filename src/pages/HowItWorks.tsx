@@ -50,7 +50,7 @@ const steps: Step[] = [
   },
   {
     title: 'Apply, and let the log keep up',
-    body: 'Apply wherever the job is. Then set the status to Applied and attach the PDF you sent, so the job, the description and your resume stay together.',
+    body: 'Apply wherever the job is, with the PDF from your library. Then set the job to Applied, so the job and its full description stay in your log.',
     visual: (
       <Stage className="flex h-full items-center justify-center p-6 sm:p-10">
         <ScreenshotFrame {...screens.jobStatus} variant="plain" className="w-full max-w-lg" />

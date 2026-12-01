@@ -99,7 +99,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: 'How do I remember which resume I sent to which job?',
-        a: 'Attach the PDF you sent to the job in your tracker, and it stays with that job.',
+        a: 'Publish a tailored PDF for each application from the editor. Your resume library keeps every version with the date it was made, so you can match it to the job.',
       },
     ],
   },

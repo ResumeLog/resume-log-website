@@ -53,11 +53,10 @@ const features: Feature[] = [
     short: 'Job tracker',
     title: 'A job tracker that fills itself in',
     plan: 'Free',
-    body: 'Every saved job lands in a table you can sort and customise. Give it a status, note your salary expectation, attach the CV you sent and keep the original description.',
+    body: 'Every saved job lands in a table you can sort and filter. Give it a status, note your salary expectation and keep the original description.',
     points: [
       'Saved, Applied, Interviewing, Negotiating, Accepted, Ghosted, Rejected',
-      'Choose which columns you see, and add your own',
-      'Attach a PDF resume to each job',
+      'Add your own statuses when the defaults don’t fit',
       'Separate lists for people and companies',
     ],
     visual: (
