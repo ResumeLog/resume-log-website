@@ -126,6 +126,10 @@ export const faqGroups: FaqGroup[] = [
         q: 'Can I get a refund?',
         a: 'Yes. Every payment has a 14-day money-back guarantee. You can cancel any time from your account settings or the link in your Paddle receipt, and keep access until the end of the period you paid for.',
       },
+      {
+        q: 'How do I downgrade to Free?',
+        a: 'In the dashboard, open Settings, then Plans, and press Downgrade on the Free plan. You keep Pro until the end of the period you’ve paid for, then move to Free and aren’t charged again.',
+      },
     ],
   },
 ]
