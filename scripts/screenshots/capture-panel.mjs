@@ -14,14 +14,14 @@ const seed = {
   rl_token: 'demo.jwt.token',
   rl_user: { id: F.me.id, email: F.me.email, firstName: 'Jordan', lastName: 'Ellis', pictureUrl: '' },
   jobLogs: F.jobs.slice(1, 6).map((j, i) => ({
-    id: j.linkedinJobId, url: j.url, capturedAt: ago(40 + i * 300), sync: 'synced',
+    id: j.externalId, url: j.url, capturedAt: ago(40 + i * 300), sync: 'synced',
     fields: { title: j.title, company: j.company, location: j.location, description: j.description },
   })),
   companyLogs: [], peopleLogs: [],
 };
 const extract = {
   fields: { title: job.title, company: job.company, location: job.location, description: job.description },
-  missingFields: [], key: job.linkedinJobId, url: job.url,
+  missingFields: [], key: job.externalId, url: job.url,
 };
 
 const stub = ({ seed, extract, url }) => {
