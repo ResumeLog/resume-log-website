@@ -59,7 +59,7 @@ const steps: Step[] = [
   },
   {
     title: 'Check in once a week',
-    body: 'Open the dashboard to see what’s moved. Update statuses as replies arrive, follow up on anything that’s gone quiet (Pro), and use the funnel to see where things stall.',
+    body: 'Open the dashboard to see what’s moved. Update statuses as replies arrive, follow up on anything that’s gone quiet (Pro), and use the pipeline to see where things stall.',
     visual: (
       <Stage className="flex h-full items-center p-6 sm:p-10">
         <ScreenshotFrame {...screens.pipeline} variant="plain" />

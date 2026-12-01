@@ -52,7 +52,7 @@ export const landingPages: LandingPage[] = [
               'Add ResumeLog to Chrome and sign in with Google (about two minutes).',
               'Open a job on LinkedIn, Indeed, Glassdoor, Ashby or Y Combinator and press Save in the side panel.',
               'Apply, then set the status to Applied and attach the resume you sent.',
-              'Update the status as replies arrive; the dashboard works out your response rate.',
+              'Update the status as replies arrive; the dashboard pipeline shows where each one stands.',
             ],
           },
         ],
@@ -77,7 +77,7 @@ export const landingPages: LandingPage[] = [
               ['Job description', 'Lost when the posting closes', 'Saved in full'],
               ['Resume you sent', 'Separate folder', 'Attached to the job'],
               ['Follow-ups', 'Remember yourself', 'Flagged after two weeks (Pro)'],
-              ['Response rate', 'Formulas', 'Worked out for you'],
+              ['Where applications stall', 'Formulas', 'A pipeline chart, built for you'],
             ],
           },
         ],
@@ -324,10 +324,10 @@ export const landingPages: LandingPage[] = [
     name: 'Job search organizer',
     title: 'Job Search Organizer & Job Hunt CRM | ResumeLog',
     description:
-      'Organise your whole job search: jobs, recruiters, companies, resumes and follow-ups in one dashboard, with a response rate and outcome funnel. Free to start.',
+      'Organise your whole job search: jobs, recruiters, companies, resumes and follow-ups in one dashboard, with a pipeline of every application. Free to start.',
     h1: { lead: 'Your whole job search,', tail: 'organised in one place.' },
     intro:
-      'ResumeLog is a job search organizer: a free Chrome extension plus a dashboard that keeps your jobs, recruiters, companies and resumes together. It shows your response rate, an outcome funnel from saved to accepted, and which applications need a follow-up.',
+      'ResumeLog is a job search organizer: a free Chrome extension plus a dashboard that keeps your jobs, recruiters, companies and resumes together. It shows how many jobs you applied to and interviewed for, where each one is now, and which applications need a follow-up.',
     screen: 'dashboard',
     sections: [
       {
@@ -357,7 +357,7 @@ export const landingPages: LandingPage[] = [
         id: 'metrics',
         heading: 'How do I know if my job search is working?',
         answer:
-          'The dashboard shows how many applications got a response by week (last 7 days, 30 days or 3 months) and a funnel from saved to accepted, so you can see whether the problem is getting replies or converting interviews.',
+          'The dashboard shows how many jobs you saved each day and a pipeline from saved to applied, interviewed and negotiated, so you can see whether the problem is getting replies or converting interviews.',
       },
     ],
     faqs: [

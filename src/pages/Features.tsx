@@ -91,10 +91,10 @@ const features: Feature[] = [
     short: 'Dashboard',
     title: 'A dashboard that shows how it’s going',
     plan: 'Free · more on Pro',
-    body: 'How many jobs, people and companies you’ve saved, how many applications got a response, and where in the process things tend to stop.',
+    body: 'What you’ve saved in the last 30 days, how many of those jobs you applied to and interviewed for, and where each one is now.',
     points: [
-      'Response rate by week: last 7 days, 30 days or 3 months',
-      'An outcome funnel from saved to accepted',
+      'Jobs, people, companies and resumes saved, day by day',
+      'A pipeline from saved to applied, interviewed and negotiated',
       'A feed of everything you’ve recently saved',
     ],
     visual: (
